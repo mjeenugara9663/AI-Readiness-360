@@ -1,3 +1,8 @@
+# ai.vrisama.in
+
+- `/` Career test and mock interview. Source: `interview-site` in the `aicareers.vrisama.in` repo.
+- `/quiz/` AI Readiness 360, the free self-assessment described below.
+
 # AI Readiness 360
 
 A free, browser-based AI readiness self-assessment by **Tech Talks with Manju**.
